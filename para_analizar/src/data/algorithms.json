@@ -1,0 +1,695 @@
+[
+  {
+    "id": "f1-sledge",
+    "phase": "F1",
+    "group": "Triggers básicos",
+    "name": "Sledgehammer (Base)",
+    "notation": "R' L R L'",
+    "recognition": "Trigger universal: intercambia triángulos centrales y aristas frontales.",
+    "notes": "Base de casi todo el método Bencisco.",
+    "arrows": [
+      {
+        "fromSticker": 24,
+        "toSticker": 42,
+        "color": "#ffffff"
+      },
+      {
+        "fromSticker": 42,
+        "toSticker": 51,
+        "color": "#ffffff"
+      }
+    ]
+  },
+  {
+    "id": "f1-hedge",
+    "phase": "F1",
+    "group": "Triggers básicos",
+    "name": "Hedgeslammer (Espejo)",
+    "notation": "L R' L' R",
+    "recognition": "Inverso exacto del Sledge desde la izquierda.",
+    "notes": "Alterna Sledge y Hedge para evitar rotaciones.",
+    "arrows": [
+      {
+        "fromSticker": 51,
+        "toSticker": 42,
+        "color": "#ffffff"
+      },
+      {
+        "fromSticker": 42,
+        "toSticker": 24,
+        "color": "#ffffff"
+      }
+    ]
+  },
+  {
+    "id": "f1-wide-sledge",
+    "phase": "F1",
+    "group": "Triggers anchos",
+    "name": "Wide Sledge (Rw)",
+    "notation": "Rw' L Rw L'",
+    "recognition": "Mueve bloques de centro + arista manteniendo la capa trasera intacta.",
+    "notes": "Muy usado en transiciones rápidas entre primera cara y centros.",
+    "arrows": [
+      {
+        "fromSticker": 24,
+        "toSticker": 42,
+        "color": "#38bdf8"
+      },
+      {
+        "fromSticker": 19,
+        "toSticker": 37,
+        "color": "#38bdf8"
+      }
+    ]
+  },
+  {
+    "id": "lc-l2c-1",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 1",
+    "notation": "R U R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-2",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 2",
+    "notation": "R U' R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-3",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 3",
+    "notation": "R U R' U R U R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-4",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 4",
+    "notation": "R U R' U R U' R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 5",
+    "notation": "R U R' U' R U R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-6",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 6",
+    "notation": "R U R' U' R U' R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-7",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 7",
+    "notation": "R U' R' U R U R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-8",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 8",
+    "notation": "R U' R' U R U' R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-9",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 9",
+    "notation": "R U' R' U' R U R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-10",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 10",
+    "notation": "R U R' U R U' R' U R U R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-11",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 11",
+    "notation": "R U' R' U' R U R' U' R U' R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-12",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 12",
+    "notation": "R U R' U R U' R' U' R U R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-13",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 13",
+    "notation": "R U R' U' R U R' U' R U' R'",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-14",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 14",
+    "notation": "Rw U R' U' R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-15",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 15",
+    "notation": "Rw U' R' U R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-16",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 16",
+    "notation": "R U R' Rw U R' U' R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-17",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 17",
+    "notation": "R U R' Rw U' R' U R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-18",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 18",
+    "notation": "R U' R' Rw U R' U' R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-19",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 19",
+    "notation": "R U' R' Rw U' R' U R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-20",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 20",
+    "notation": "R U R' U' Rw U R' U' R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-21",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 21",
+    "notation": "R U R' U' Rw U' R' U R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-22",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 22",
+    "notation": "R U R' U Rw U' R' U R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-23",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 23",
+    "notation": "R U' R' U' Rw U R' U' R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-24",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 24",
+    "notation": "R U R' U R U' R' Rw U R' U' R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-25",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 25",
+    "notation": "R U R' U R U' R' U' Rw U R' U' R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-26",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 26",
+    "notation": "R U' R' U' R U R' U Rw U' R' U R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-27",
+    "phase": "L2C",
+    "group": "L2C (Last 2 Centers)",
+    "name": "L2C — L2C 27",
+    "notation": "R U R' U' R U R' U Rw U' R' U R",
+    "recognition": "Set L2C (Last 2 Centers).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-1",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT — Top right · white on side",
+    "notation": "R' L' R L",
+    "recognition": "Set LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-2",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT — Top back · white on right",
+    "notation": "L' R' L R",
+    "recognition": "Set LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-3",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT — LBT 1",
+    "notation": "BL R' L' R L BL'",
+    "recognition": "Set LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-4",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT — LBT 5",
+    "notation": "BL L' R' L R BL'",
+    "recognition": "Set LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-1",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 1",
+    "notation": "BL R' L' R L BL'",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 5",
+    "notation": "BL L' R' L R BL'",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-3",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 11",
+    "notation": "Uw U' L U R' L' R L U' L R' L R",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-4",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 15",
+    "notation": "L' R' L R U' L' R' L R",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 16",
+    "notation": "U R' L' R L U R' L' R L",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-6",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 27",
+    "notation": "R' L' R L' U L' R' L R U' L'",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-7",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 28",
+    "notation": "U' L' R' L F' L R L' R' F R",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-8",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 30",
+    "notation": "R' L' R L U' F R B' R' F' B",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-9",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 31",
+    "notation": "R' F' R' B' R' B R' F L' R L",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-10",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 32",
+    "notation": "Uw' L U L' B L' B' R' L' R U' L'",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-11",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 37",
+    "notation": "L' R' L R U R' L' R L",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-12",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 38",
+    "notation": "L R' L' BL' L R L' BL",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-13",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 44",
+    "notation": "U L U L' R' L R U' L'",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-14",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 62",
+    "notation": "U' L R' F' L' F L' R U L",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-15",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 64",
+    "notation": "U' L' U' L' R' L R U L",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-16",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 65",
+    "notation": "Uw' U R' L' R L",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-17",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 66",
+    "notation": "U' R2' D R D' R",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-18",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 80",
+    "notation": "R' L' F' R L R' L' F R L",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-19",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 91",
+    "notation": "F' BL' F' B L' B' L F BL F",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-20",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 94",
+    "notation": "L' U' R B' R L' R L B U L",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-21",
+    "phase": "LBT",
+    "group": "LBT Full",
+    "name": "LBT — LBT 96",
+    "notation": "U L U L' R B' R' B' L B' U' L'",
+    "recognition": "Set LBT Full.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lt-1",
+    "phase": "L3T",
+    "group": "3-Look L3T — LT",
+    "name": "3-Look — LT 2",
+    "notation": "B' R B' R' Rw B R' B' R Rw' B'",
+    "recognition": "Set 3-Look L3T — LT.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lt-2",
+    "phase": "L3T",
+    "group": "3-Look L3T — LT",
+    "name": "3-Look — LT 3",
+    "notation": "B Rw R' B R B' Rw' R B R' B",
+    "recognition": "Set 3-Look L3T — LT.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-1",
+    "phase": "TCP",
+    "group": "TCP (Top Corner Permutation)",
+    "name": "TCP — Tc",
+    "notation": "B' R' F R' B R F' R",
+    "recognition": "Set TCP (Top Corner Permutation).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-2",
+    "phase": "TCP",
+    "group": "TCP (Top Corner Permutation)",
+    "name": "TCP — Tc+",
+    "notation": "B' R B R'",
+    "recognition": "Set TCP (Top Corner Permutation).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-3",
+    "phase": "TCP",
+    "group": "TCP (Top Corner Permutation)",
+    "name": "TCP — Tc-",
+    "notation": "B' R B R F R' B' R F' R' B R'",
+    "recognition": "Set TCP (Top Corner Permutation).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-4",
+    "phase": "TCP",
+    "group": "TCP (Top Corner Permutation)",
+    "name": "TCP — Tl",
+    "notation": "U' R' F' R B' R' F R2 B R'",
+    "recognition": "Set TCP (Top Corner Permutation).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-5",
+    "phase": "TCP",
+    "group": "TCP (Top Corner Permutation)",
+    "name": "TCP — Tl-",
+    "notation": "U' R' F' R B' R' F' R' B R F' R",
+    "recognition": "Set TCP (Top Corner Permutation).",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-1",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Tc",
+    "notation": "B' R' F R' B R F' R",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Tc+",
+    "notation": "B' R B R'",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-3",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Tc-",
+    "notation": "B' R B R F R' B' R F' R' B R'",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-4",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Tl",
+    "notation": "U' R' F' R B' R' F R2 B R'",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-5",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Tl-",
+    "notation": "U' R' F' R B' R' F' R' B R F' R",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-6",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Oc+",
+    "notation": "L R' L' R' B' R' B",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-7",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Oa-",
+    "notation": "B' R B R L R L'",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-8",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Vc+",
+    "notation": "R' U' R' L R L' U R L R' L' B' R B",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-9",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Wc-",
+    "notation": "[U'] Rw' L R L' U' B' R B R' U Rw R'",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-10",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Wl",
+    "notation": "[U] Rs' L R' L' Rw U' Rw' L R L' Rs",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-11",
+    "phase": "L3T",
+    "group": "1-Look L3T",
+    "name": "1-Look — Jb",
+    "notation": "R' U R B' R B R' L R' L' U' R",
+    "recognition": "Set 1-Look L3T.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  }
+]

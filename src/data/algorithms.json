@@ -1,0 +1,3251 @@
+[
+  {
+    "id": "f1-sledge",
+    "phase": "F1",
+    "group": "Triggers básicos",
+    "name": "Sledgehammer (Base)",
+    "notation": "R' L R L'",
+    "recognition": "Trigger universal: intercambia triángulos centrales y aristas frontales.",
+    "notes": "Base de casi todo el método Bencisco.",
+    "arrows": [
+      {
+        "fromSticker": 24,
+        "toSticker": 42,
+        "color": "#ffffff"
+      },
+      {
+        "fromSticker": 42,
+        "toSticker": 51,
+        "color": "#ffffff"
+      }
+    ]
+  },
+  {
+    "id": "f1-hedge",
+    "phase": "F1",
+    "group": "Triggers básicos",
+    "name": "Hedgeslammer (Espejo)",
+    "notation": "L R' L' R",
+    "recognition": "Inverso exacto del Sledge desde la izquierda.",
+    "notes": "Alterna Sledge y Hedge para evitar rotaciones.",
+    "arrows": [
+      {
+        "fromSticker": 51,
+        "toSticker": 42,
+        "color": "#ffffff"
+      },
+      {
+        "fromSticker": 42,
+        "toSticker": 24,
+        "color": "#ffffff"
+      }
+    ]
+  },
+  {
+    "id": "f1-wide-sledge",
+    "phase": "F1",
+    "group": "Triggers anchos",
+    "name": "Wide Sledge (Rw)",
+    "notation": "Rw' L Rw L'",
+    "recognition": "Mueve bloques de centro + arista manteniendo la capa trasera intacta.",
+    "notes": "Muy usado en transiciones rápidas entre primera cara y centros.",
+    "arrows": [
+      {
+        "fromSticker": 24,
+        "toSticker": 42,
+        "color": "#38bdf8"
+      },
+      {
+        "fromSticker": 19,
+        "toSticker": 37,
+        "color": "#38bdf8"
+      }
+    ]
+  },
+  {
+    "id": "lc-l2c-5329",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 1",
+    "notation": "R U R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5330",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 2",
+    "notation": "R U' R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5331",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 3",
+    "notation": "R U R' U R U R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5332",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 4",
+    "notation": "R U R' U R U' R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5333",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 5",
+    "notation": "R U R' U' R U R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5334",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 6",
+    "notation": "R U R' U' R U' R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5335",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 7",
+    "notation": "R U' R' U R U R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5336",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 8",
+    "notation": "R U' R' U R U' R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5337",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 9",
+    "notation": "R U' R' U' R U R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5338",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 10",
+    "notation": "R U R' U R U' R' U R U R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5339",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 11",
+    "notation": "R U' R' U' R U R' U' R U' R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5340",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 12",
+    "notation": "R U R' U R U' R' U' R U R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5341",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 13",
+    "notation": "R U R' U' R U R' U' R U' R'",
+    "recognition": "Subconjunto L2C · Correct scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5342",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 14",
+    "notation": "Rw U R' U' R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5343",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 15",
+    "notation": "Rw U' R' U R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5344",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 16",
+    "notation": "R U R' Rw U R' U' R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5345",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 17",
+    "notation": "R U R' Rw U' R' U R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5346",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 18",
+    "notation": "R U' R' Rw U R' U' R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5347",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 19",
+    "notation": "R U' R' Rw U' R' U R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5348",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 20",
+    "notation": "R U R' U' Rw U R' U' R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5349",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 21",
+    "notation": "R U R' U' Rw U' R' U R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5350",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 22",
+    "notation": "R U R' U Rw U' R' U R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5351",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 23",
+    "notation": "R U' R' U' Rw U R' U' R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5352",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 24",
+    "notation": "R U R' U R U' R' Rw U R' U' R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5353",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 25",
+    "notation": "R U R' U R U' R' U' Rw U R' U' R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5354",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 26",
+    "notation": "R U' R' U' R U R' U Rw U' R' U R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-l2c-5355",
+    "phase": "L2C",
+    "group": "L2C",
+    "name": "L2C — L2C 27",
+    "notation": "R U R' U' R U R' U Rw U' R' U R",
+    "recognition": "Subconjunto L2C · Incorrect scheme.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5206",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — Corner twisted",
+    "notation": "R' L' R L' {U,BL} L R' L'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5207",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — Top right · white on side",
+    "notation": "R' L' R L",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5208",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — Top left · white on side",
+    "notation": "{U,BL} L R L' R'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5209",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — Top back · white on right",
+    "notation": "L' R' L R",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5210",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — Top back · white on left",
+    "notation": "{U,BL} R L R' L'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5211",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — Top right · white in front",
+    "notation": "L' H L",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5212",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — Top left · white in front",
+    "notation": "L H' L'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5213",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 1",
+    "notation": "BL R' L' R L BL'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5214",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 2",
+    "notation": "{U,BL} BR' L R L' R' BR",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5215",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 5",
+    "notation": "BL L' R' L R BL'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5216",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 6",
+    "notation": "{U,BL} BR' R L R' L' BR",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5217",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 9",
+    "notation": "L R' L R U' H' U L",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5218",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 10",
+    "notation": "U R' L' R U S U' L",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5219",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 13",
+    "notation": "{B,BL} F Rw R' U R U' Rw' R U R' U' F'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5220",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 14",
+    "notation": "{B,BL} F U R U' R' Rw U R' U' R Rw' F'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5221",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 17",
+    "notation": "{U,BL} B' R' B U S U' R",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-2look-5222",
+    "phase": "LBT",
+    "group": "LBT 2-Look",
+    "name": "LBT 2-Look — LBT 18",
+    "notation": "{U,BL} L R L' U' H U R'",
+    "recognition": "Subconjunto LBT 2-Look.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5025",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 1",
+    "notation": "BL R' L' R L BL'",
+    "recognition": "Subconjunto LBT · One solved, one on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5026",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 2",
+    "notation": "{U,BL} BR' L R L' R' BR",
+    "recognition": "Subconjunto LBT · One solved, one on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5027",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 3",
+    "notation": "L' U S' U' L U R' L' R L",
+    "recognition": "Subconjunto LBT · One solved, one on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5028",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 4",
+    "notation": "L U' S U L R' L R",
+    "recognition": "Subconjunto LBT · One solved, one on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5029",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 5",
+    "notation": "BL L' R' L R BL'",
+    "recognition": "Subconjunto LBT · One solved, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5030",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 6",
+    "notation": "{U,BL} BR' R L R' L' BR",
+    "recognition": "Subconjunto LBT · One solved, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5031",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 7",
+    "notation": "BLw' U' H U B' BLw L",
+    "recognition": "Subconjunto LBT · One solved, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5032",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 8",
+    "notation": "{U,BL} BRw U L' B L B' U' B BRw' R'",
+    "recognition": "Subconjunto LBT · One solved, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5033",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 9",
+    "notation": "L R' L R U' H' U L",
+    "recognition": "Subconjunto LBT · One on top, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5034",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 10",
+    "notation": "U R' L' R U S U' L",
+    "recognition": "Subconjunto LBT · One on top, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5035",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 11",
+    "notation": "Uw U' L U R' L' R L U' L R' L R",
+    "recognition": "Subconjunto LBT · One on top, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5036",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 12",
+    "notation": "R' L' R L' U H U' L'",
+    "recognition": "Subconjunto LBT · One on top, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5037",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 13",
+    "notation": "{B,BL} F Rw R' U R U' Rw' R U R' U' F'",
+    "recognition": "Subconjunto LBT · One in wrong slot, one on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5038",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 14",
+    "notation": "{B,BL} F U R U' R' Rw U R' U' R Rw' F'",
+    "recognition": "Subconjunto LBT · One in wrong slot, one on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5039",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 15",
+    "notation": "L' R' L R U' L' R' L R",
+    "recognition": "Subconjunto LBT · One in wrong slot, one on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5040",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 16",
+    "notation": "U R' L' R L U R' L' R L",
+    "recognition": "Subconjunto LBT · One in wrong slot, one on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5041",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 17",
+    "notation": "{U,BL} B' R' B U S U' R",
+    "recognition": "Subconjunto LBT · One in wrong slot, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5042",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 18",
+    "notation": "{U,BL} L R L' U' H U R'",
+    "recognition": "Subconjunto LBT · One in wrong slot, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5043",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 19",
+    "notation": "L' U' S' U R' L R",
+    "recognition": "Subconjunto LBT · One in wrong slot, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5044",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 20",
+    "notation": "L U S' U' R' L R L",
+    "recognition": "Subconjunto LBT · One in wrong slot, one in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5046",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 22",
+    "notation": "B L B' L' U L' U H U' L",
+    "recognition": "Subconjunto LBT · Both in slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5047",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 23",
+    "notation": "BL' H U H' U' BL",
+    "recognition": "Subconjunto LBT · Both in slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5048",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 24",
+    "notation": "R' L' R L' {U,BL} L R' L'",
+    "recognition": "Subconjunto LBT · Both in slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5049",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 25",
+    "notation": "U' L' U S' U' R' L R",
+    "recognition": "Subconjunto LBT · Both on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5050",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 26",
+    "notation": "R' L R S' U' S U L'",
+    "recognition": "Subconjunto LBT · Both on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5051",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 27",
+    "notation": "R' L' R L' U L' R' L R U' L'",
+    "recognition": "Subconjunto LBT · Both on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5052",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 28",
+    "notation": "U' L' R' L F' L R L' R' F R",
+    "recognition": "Subconjunto LBT · Both on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5053",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 29",
+    "notation": "L BL' B' BL S' BL' B BL L'",
+    "recognition": "Subconjunto LBT · Both in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5054",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 30",
+    "notation": "R' L' R L U' F R B' R' F' B",
+    "recognition": "Subconjunto LBT · Both in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5055",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 31",
+    "notation": "R' F' R' B' R' B R' F L' R L",
+    "recognition": "Subconjunto LBT · Both in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5056",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 32",
+    "notation": "Uw' L U L' B L' B' R' L' R U' L'",
+    "recognition": "Subconjunto LBT · Both in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5057",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 33",
+    "notation": "U' F S F'",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5058",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 34",
+    "notation": "U BL' H BL",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5059",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 35",
+    "notation": "L' U' S U R' L R",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5060",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 36",
+    "notation": "{U,BL} R U S' U' L R' L'",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5061",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 37",
+    "notation": "L' R' L R U R' L' R L",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5062",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 38",
+    "notation": "L R' L' BL' L R L' BL",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5063",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 39",
+    "notation": "Uw F U H U' F'",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5064",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 40",
+    "notation": "Uw' BL' U H' U' BL",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5065",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 41",
+    "notation": "U F U' S' U F'",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5066",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 42",
+    "notation": "U BL' U H U' BL",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5067",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 43",
+    "notation": "{U,BL} U' R' U' R L R' L' U R",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5068",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 44",
+    "notation": "U L U L' R' L R U' L'",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5069",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 45",
+    "notation": "{U,BL} U BR U S' U' BR'",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5070",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 46",
+    "notation": "U' BL' U' S U BL",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5071",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 47",
+    "notation": "{U,BL} U BR U H U' BR'",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5072",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 48",
+    "notation": "U BL' U' H U BL",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5073",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 49",
+    "notation": "U' L' U' S U L",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5074",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 50",
+    "notation": "{U,BL} U R U S' U' R'",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5075",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 51",
+    "notation": "U L U H' U' L'",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5076",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 52",
+    "notation": "U' L' U' H U L",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5077",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 53",
+    "notation": "L' U S' U' L",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5078",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 54",
+    "notation": "{U,BL} R U' S U R'",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5079",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 55",
+    "notation": "R' L R U H' U' L'",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5080",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 56",
+    "notation": "{U,BL} L R' L' U' B L' B' L U R",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5081",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 57",
+    "notation": "{U,BL} B' R B U S U' R'",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5082",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 58",
+    "notation": "R L U' S U L' R'",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5083",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 59",
+    "notation": "{U,BL} U R U S U' R'",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5084",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 60",
+    "notation": "U L U H U' L'",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5085",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 61",
+    "notation": "{U,BL} U R' L F R F' R L' U' R'",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5086",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 62",
+    "notation": "U' L R' F' L' F L' R U L",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5087",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 63",
+    "notation": "{U,BL} U R U R L R' L' U' R'",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5088",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 64",
+    "notation": "U' L' U' L' R' L R U L",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5089",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 65",
+    "notation": "Uw' U R' L' R L",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5090",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 66",
+    "notation": "U' R2' D R D' R",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5091",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 67",
+    "notation": "Uw L U' H' U L'",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5092",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 68",
+    "notation": "Uw' L' U H U' L",
+    "recognition": "Subconjunto LBT · Pair on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5093",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 69",
+    "notation": "H U R' L' R L",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5094",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 70",
+    "notation": "{U,BL} S' U' R L R' L'",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5095",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 71",
+    "notation": "{U,BL} U S' U' R' B' R B",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5096",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 72",
+    "notation": "R' L R U S' U' L'",
+    "recognition": "Subconjunto LBT · Pair in middle.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5097",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 73",
+    "notation": "U L U S U' L'",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5098",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 74",
+    "notation": "{U,BL} U' R' U' S' U R",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5099",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 75",
+    "notation": "{U,BL} Uw U R' U' S U R",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5100",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 76",
+    "notation": "Uw' U' L U S' U' L'",
+    "recognition": "Subconjunto LBT · Triangle on top above opposite slot.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5101",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 77",
+    "notation": "U S' U' L' R' L R",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5102",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 78",
+    "notation": "U' S' U R' L' R L",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5103",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 79",
+    "notation": "{U,BL} L R F L' R' L R F' L' R'",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5104",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 80",
+    "notation": "R' L' F' R L R' L' F R L",
+    "recognition": "Subconjunto LBT · Triangle on top in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5105",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 81",
+    "notation": "{U,BL} R L R' L' U' R L R' L'",
+    "recognition": "Subconjunto LBT · Triangles on left.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5106",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 82",
+    "notation": "H' U L' R' L R",
+    "recognition": "Subconjunto LBT · Triangles on left.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5107",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 83",
+    "notation": "L R' L R U' H U L",
+    "recognition": "Subconjunto LBT · Triangles on left.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5108",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 84",
+    "notation": "R L U S' U' L' R'",
+    "recognition": "Subconjunto LBT · Triangles on left.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5109",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 85",
+    "notation": "U' S' U' R' L' R L",
+    "recognition": "Subconjunto LBT · Triangles on right.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5110",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 86",
+    "notation": "{U,BL} L U L' R L R' U' L'",
+    "recognition": "Subconjunto LBT · Triangles on right.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5111",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 87",
+    "notation": "{U,BL} U L' R' U' S U R L",
+    "recognition": "Subconjunto LBT · Triangles on right.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5112",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 88",
+    "notation": "U R L U' H' U L' R'",
+    "recognition": "Subconjunto LBT · Triangles on right.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5113",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 89",
+    "notation": "{U,BL} L U F L' R L R' F' U' L'",
+    "recognition": "Subconjunto LBT · Triangles in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5114",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 90",
+    "notation": "L' R' L R L U H U' L'",
+    "recognition": "Subconjunto LBT · Triangles in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5115",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 91",
+    "notation": "F' BL' F' B L' B' L F BL F",
+    "recognition": "Subconjunto LBT · Triangles in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5116",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 92",
+    "notation": "{U,BL} BR R' L R BR' L' U' R L R' L'",
+    "recognition": "Subconjunto LBT · Triangles in back.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5117",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 93",
+    "notation": "U BL' U BL S BL' U' BL",
+    "recognition": "Subconjunto LBT · Both in slot, corner on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5118",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 94",
+    "notation": "L' U' R B' R L' R L B U L",
+    "recognition": "Subconjunto LBT · Both in slot, corner on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5119",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 95",
+    "notation": "BL' U' BL S BL' U BL",
+    "recognition": "Subconjunto LBT · Both in slot, corner on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lbt-5120",
+    "phase": "LBT",
+    "group": "LBT",
+    "name": "LBT — LBT 96",
+    "notation": "U L U L' R B' R' B' L B' U' L'",
+    "recognition": "Subconjunto LBT · Both in slot, corner on top.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-21",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — V",
+    "notation": "S' U' S' U",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-19",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — Q",
+    "notation": "S U",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-20",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — W",
+    "notation": "S' U' H U",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-24",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — J",
+    "notation": "S' U",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-23",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — L",
+    "notation": "S U'",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-22",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — B",
+    "notation": "S' U' S' U'",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-25",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — Z",
+    "notation": "S U",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-26",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — S",
+    "notation": "S' U'",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-28",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — X",
+    "notation": "S' U' S' U' H U",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-pf-27",
+    "phase": "3L3T",
+    "group": "PF",
+    "name": "PF — Y",
+    "notation": "S' U' H' U'",
+    "recognition": "Subconjunto PF.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tl-29",
+    "phase": "3L3T",
+    "group": "TL",
+    "name": "TL — TL 1",
+    "notation": "S",
+    "recognition": "Subconjunto TL.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tl-30",
+    "phase": "3L3T",
+    "group": "TL",
+    "name": "TL — TL 2",
+    "notation": "H",
+    "recognition": "Subconjunto TL.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tl-31",
+    "phase": "3L3T",
+    "group": "TL",
+    "name": "TL — TL 3",
+    "notation": "H S",
+    "recognition": "Subconjunto TL.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tl-32",
+    "phase": "3L3T",
+    "group": "TL",
+    "name": "TL — TL 4",
+    "notation": "S' H",
+    "recognition": "Subconjunto TL.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tl-33",
+    "phase": "3L3T",
+    "group": "TL",
+    "name": "TL — TL 5",
+    "notation": "H' S",
+    "recognition": "Subconjunto TL.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lt-34",
+    "phase": "3L3T",
+    "group": "LT",
+    "name": "LT — LT 1",
+    "notation": "{B,BR} Rw U R' U' R Rw' U R U' R'",
+    "recognition": "Subconjunto LT.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lt-35",
+    "phase": "3L3T",
+    "group": "LT",
+    "name": "LT — LT 2",
+    "notation": "B' R B' R' Rw B R' B' R Rw' B'",
+    "recognition": "Subconjunto LT.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-lt-36",
+    "phase": "3L3T",
+    "group": "LT",
+    "name": "LT — LT 3",
+    "notation": "B Rw R' B R B' Rw' R B R' B",
+    "recognition": "Subconjunto LT.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-18",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — T",
+    "notation": "R B' R' B {L,F} R' U R U'",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-6",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — T+",
+    "notation": "{R,BR} R' U' Rw' R U' R U R' Rw U",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-12",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — T-",
+    "notation": "{L,U} R U R' Rw U R' U' R Rw' U'",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-13",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tc",
+    "notation": "B' R' F R' B R F' R",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-1",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tc+",
+    "notation": "B' R B R'",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-8",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tc-",
+    "notation": "B' R B R F R' B' R F' R' B R'",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-14",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Ta",
+    "notation": "{B,BL} U R D' R U' R' D R'",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-2",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Ta+",
+    "notation": "{B,BL} U R' U' R' D' R U R' D R U' R",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-7",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Ta-",
+    "notation": "{L,U} R U' R' U",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-17",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tb",
+    "notation": "{B,BR} R' U' R D' R U' R' D R' U' R",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-5",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tb+",
+    "notation": "{R,BR} U Rw' U' R U Rw R2' U' R",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-11",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tb-",
+    "notation": "{L,U} U' Rw U R' U' Rw2 R' U R'",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-15",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tr",
+    "notation": "{R,U} F R BR R' L R BR' R2' L' R",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-3",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tr+",
+    "notation": "{L,U} R' D R' U' R D R U R' D R",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-10",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tr-",
+    "notation": "{L,U} U' D R' U R D' {L,D} R' U R U'",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-16",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tl",
+    "notation": "U' R' F' R B' R' F R2 B R'",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-4",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tl+",
+    "notation": "{R,BR} U D' R U' R' D {R,D} U R' U' R",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-tcp-9",
+    "phase": "2L3T",
+    "group": "TCP",
+    "name": "TCP — Tl-",
+    "notation": "U' R' F' R B' R' F' R' B R F' R",
+    "recognition": "Subconjunto TCP.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2410",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — T",
+    "notation": "R B' R' B {L,F} R' U R U'",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2411",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — T+",
+    "notation": "{R,BR} R' U' Rw' R U' R U R' Rw U",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2412",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — T-",
+    "notation": "{L,U} R U R' Rw U R' U' R Rw' U'",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2413",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tc",
+    "notation": "B' R' F R' B R F' R",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2414",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tc+",
+    "notation": "B' R B R'",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2415",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tc-",
+    "notation": "B' R B R F R' B' R F' R' B R'",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2416",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ta",
+    "notation": "{B,BL} U R D' R U' R' D R'",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2417",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ta+",
+    "notation": "{B,BL} U R' U' R' D' R U R' D R U' R",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2418",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ta-",
+    "notation": "{L,U} R U' R' U",
+    "recognition": "Subconjunto 1L3T · T · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2419",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tb",
+    "notation": "{B,BR} R' U' R D' R U' R' D R' U' R",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2420",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tb+",
+    "notation": "{R,BR} U Rw' U' R U Rw R2' U' R",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2421",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tb-",
+    "notation": "{L,U} U' Rw U R' U' Rw2 R' U R'",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2422",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tr",
+    "notation": "{R,U} F R BR R' L R BR' R2' L' R",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2423",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tr+",
+    "notation": "{L,U} R' D R' U' R D R U R' D R",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2424",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tr-",
+    "notation": "{L,U} U' D R' U R D' {L,D} R' U R U'",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2425",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tl",
+    "notation": "U' R' F' R B' R' F R2 B R'",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2426",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tl+",
+    "notation": "{R,BR} U D' R U' R' D {R,D} U R' U' R",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2427",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Tl-",
+    "notation": "U' R' F' R B' R' F' R' B R F' R",
+    "recognition": "Subconjunto 1L3T · T · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2464",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — X",
+    "notation": "S U S U S' U' H",
+    "recognition": "Subconjunto 1L3T · X · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2465",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — X+",
+    "notation": "[U'] S' U' S' U' S U S'",
+    "recognition": "Subconjunto 1L3T · X · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2466",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — X-",
+    "notation": "[U] S U S U S' U' S",
+    "recognition": "Subconjunto 1L3T · X · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2467",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Xb",
+    "notation": "H' U S U' S' U' S'",
+    "recognition": "Subconjunto 1L3T · X · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2468",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Xb+",
+    "notation": "[U'] S' U S U' S' U' S'",
+    "recognition": "Subconjunto 1L3T · X · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2469",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Xb-",
+    "notation": "[U] S U' S' U S U S",
+    "recognition": "Subconjunto 1L3T · X · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2470",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Y",
+    "notation": "[U'] S' U H U H",
+    "recognition": "Subconjunto 1L3T · Y · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2471",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Y+",
+    "notation": "{U,BL} S' U' S U' S",
+    "recognition": "Subconjunto 1L3T · Y · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2472",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Y-",
+    "notation": "{U,BR} S U S' U S'",
+    "recognition": "Subconjunto 1L3T · Y · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2473",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Yb",
+    "notation": "[U'] {U,BL} S' U S' U H",
+    "recognition": "Subconjunto 1L3T · Y · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2474",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Yb+",
+    "notation": "{U,BL} S U' S U' S'",
+    "recognition": "Subconjunto 1L3T · Y · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2475",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Yb-",
+    "notation": "{U,BR} S' U S' U S",
+    "recognition": "Subconjunto 1L3T · Y · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2297",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — O+",
+    "notation": "{L,F} R' U R' D' R U' R' D R'",
+    "recognition": "Subconjunto 1L3T · O · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2298",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — O-",
+    "notation": "{L,F} R D' R U R' D R U' R",
+    "recognition": "Subconjunto 1L3T · O · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2299",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Oc",
+    "notation": "{L,F} U' Rs' U' R' U Rs U' R U'",
+    "recognition": "Subconjunto 1L3T · O · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2300",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Oc+",
+    "notation": "L R' L' R' B' R' B",
+    "recognition": "Subconjunto 1L3T · O · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2301",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Oc-",
+    "notation": "{B,U} R U' R' U' {U,BL} R D' R U' R' D R'",
+    "recognition": "Subconjunto 1L3T · O · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2302",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Oa",
+    "notation": "{R,F} U R' U' Rw U R' U' Rw U R' U'",
+    "recognition": "Subconjunto 1L3T · O · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2303",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Oa+",
+    "notation": "L R' L' R2 {B,U} U Rw R' U R' U' Rw' R U'",
+    "recognition": "Subconjunto 1L3T · O · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2304",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Oa-",
+    "notation": "B' R B R L R L'",
+    "recognition": "Subconjunto 1L3T · O · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2305",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ob",
+    "notation": "{B,BR} Rw U R' U' Rs' U R U' R'",
+    "recognition": "Subconjunto 1L3T · O · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2306",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ob+",
+    "notation": "{U,BL} BLw' U B' S' B U' BLw",
+    "recognition": "Subconjunto 1L3T · O · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2307",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ob-",
+    "notation": "BLw U' L H' L' U R'",
+    "recognition": "Subconjunto 1L3T · O · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2308",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — V",
+    "notation": "{R,D} D' R' U' H S U R D",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2309",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — V+",
+    "notation": "[U] {B,R} U Rw' L' Rw U' L U Rw' L' Rw U'",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2310",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — V-",
+    "notation": "[U] {R,L} Rw U' L U Rw' L' Rw U' L U Rw'",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2311",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Vc",
+    "notation": "[U] BR' Rw S' U' S U Rw' BR",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2312",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Vc+",
+    "notation": "R' U' R' L R L' U R L R' L' B' R B",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2313",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Vc-",
+    "notation": "[U] B' BLw U S U S U L BLw'",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2314",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Va",
+    "notation": "[U'] BR' Rw S' U S U' Rw' BR",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2315",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Va+",
+    "notation": "BLw L' U' S' U' S' U' BLw' B",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2316",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Va-",
+    "notation": "[U'] R U H U' R' B' R B L R' L'",
+    "recognition": "Subconjunto 1L3T · V · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2317",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Vb",
+    "notation": "[U] {U,BR} Rw' L R L' Rw R' U S'",
+    "recognition": "Subconjunto 1L3T · V · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2318",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Vb+",
+    "notation": "[U'] BLw L' U H' U' BLw' B",
+    "recognition": "Subconjunto 1L3T · V · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2319",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Vb-",
+    "notation": "B' BLw U H U' L BLw'",
+    "recognition": "Subconjunto 1L3T · V · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2320",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Q",
+    "notation": "[U] {L,F} R U R' U' Rw R' U R U' Rw'",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2321",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Q+",
+    "notation": "[U'] {U,BR} H U' S'",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2322",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Q-",
+    "notation": "[U] {U,BR} S U H'",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2323",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qc",
+    "notation": "[U] H' U S'",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2324",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qc+",
+    "notation": "[U'] {B,U} U' R' D R' U R D' R U' R U R'",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2325",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qc-",
+    "notation": "[U'] {U,BR} S U' S",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2326",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qa",
+    "notation": "[U'] {U,BR} S U' H",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2327",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qa+",
+    "notation": "[U] {U,BL} S' U S'",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2328",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qa-",
+    "notation": "[U] {L,U} R U' R' U R' D R' U' R D' R U",
+    "recognition": "Subconjunto 1L3T · Q · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2329",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qb",
+    "notation": "[U] {R,U} U' R BR' U R' U' R BR' U R' U' R BR' U R'",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2330",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qb+",
+    "notation": "{B,U} U R BR' R' U' R U BR R' U'",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2331",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qb-",
+    "notation": "{R,D} R U R' U Rw BR Rw' U R U' R'",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2332",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qr",
+    "notation": "[U] {R,U} U R Rw' U' R U R' Rw U' R'",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2333",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qr+",
+    "notation": "{U,BL} S U S' U S",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2334",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Qr-",
+    "notation": "S U' L Rw' R L' R' L Rw L'",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2335",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ql",
+    "notation": "[U'] {L,U} R U Rw' R U' R' U Rw R' U'",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2336",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ql+",
+    "notation": "[U] {B,BL} U Rw' U' R U R' Rw U' BR U R' U' R",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2337",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ql-",
+    "notation": "{U,BR} S' U' S U' S'",
+    "recognition": "Subconjunto 1L3T · Q · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2338",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — W",
+    "notation": "[U] S' U H U' {U,BL} S'",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2339",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — W+",
+    "notation": "[U] {B,U} BR' R' U' R D R' U R D' BR",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2340",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — W-",
+    "notation": "[U'] {R,U} D R D R' U' R D' R' D' U",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2341",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wc",
+    "notation": "[U'] {B,U} R U' R' U R U' BR' R' U R U' BR R' U",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2342",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wc+",
+    "notation": "[U'] S U' S' U S",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2343",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wc-",
+    "notation": "[U'] Rw' L R L' U' B' R B R' U Rw R'",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2344",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wa",
+    "notation": "[U] {R,U} R U' R' U R U' BR R' U R U' BR' R' U",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2345",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wa+",
+    "notation": "[U] {U,BL} Rw B' R' B U S' U' Rs'",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2346",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wa-",
+    "notation": "[U] S' U S U' S'",
+    "recognition": "Subconjunto 1L3T · W · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2347",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wb",
+    "notation": "[U'] H' U S U S",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2348",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wb+",
+    "notation": "[U'] {U,BR} BR' R U' S' U R' BR",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2349",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wb-",
+    "notation": "[U] {U,BL} BL L' U S U' L BL'",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2350",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wr",
+    "notation": "[U] {B,U} U' Rw' R' U R D' R U' R' D Rw U",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2351",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wr+",
+    "notation": "{U,BL} Rs' U S' U' L R' L' Rw",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2352",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wr-",
+    "notation": "[U] {U,BR} S U' S' U' S'",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2353",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wl",
+    "notation": "[U] Rs' L R' L' Rw U' Rw' L R L' Rs",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2354",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wl+",
+    "notation": "[U'] {U,BL} S' U S U S",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2355",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Wl-",
+    "notation": "Rs U' H' U B' R B Rw'",
+    "recognition": "Subconjunto 1L3T · W · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2392",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — B",
+    "notation": "[U'] R U R' U S' U' B' R B U' R'",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2393",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — B+",
+    "notation": "[U] {U,BL} S U S U H",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2394",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — B-",
+    "notation": "[U'] H U' H U' S",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2395",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bc",
+    "notation": "[U'] {U,BR} S' U' S' U' S'",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2396",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bc+",
+    "notation": "[U'] {L,F} U R D' R U' R' D' R' U R D' R' U'",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2397",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bc-",
+    "notation": "[U] {U,BL} S U H U S'",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2398",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ba",
+    "notation": "[U] {U,BL} S U S U S",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2399",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ba+",
+    "notation": "[U] S' U Rw R' L R' L' R2 Rw'",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2400",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ba-",
+    "notation": "[U] {R,U} U' R' D R2 U R2' D R U' R' D R U",
+    "recognition": "Subconjunto 1L3T · B · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2401",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bb",
+    "notation": "S' U' H U S'",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2402",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bb+",
+    "notation": "[U] {U,BL} BR' R' U' Rw L R' L' R Rw' U R BR",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2403",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bb-",
+    "notation": "S U Rw' R B' R B Rw R2'",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2404",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Br",
+    "notation": "[U'] {U,BR} L BLw' U S' U' B' BLw",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2405",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Br+",
+    "notation": "{U,BL} B' BLw U S' U' BLw' B",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2406",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Br-",
+    "notation": "[U] {U,BR} S' U' S' U S",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2407",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bl",
+    "notation": "BLw' B U S U' BLw L'",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2408",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bl+",
+    "notation": "S' U' S U S",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2409",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Bl-",
+    "notation": "[U'] {U,BR} B' BLw U S U' BLw' B",
+    "recognition": "Subconjunto 1L3T · B · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2356",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — J",
+    "notation": "[U'] {L,U} R U' BR Rw' R U R' U' Rw BR' R' U",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2357",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — J+",
+    "notation": "[U] {B,L} Rw U' Rw' R BR R' Rw U Rw' R BR'",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2358",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — J-",
+    "notation": "[U] {L,U} R' D' R U' R' D R U",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2359",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jc",
+    "notation": "{R,U} Rw' R U' R' D R' U R D' Rw",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2360",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jc+",
+    "notation": "[U] {BL,F} B R' U R' L R L' U' B' R",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2361",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jc-",
+    "notation": "{U,BR} S' U' S' U' H'",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2362",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ja",
+    "notation": "[U'] {L,F} Rw D R' U R D' R U' Rw' R'",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2363",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ja+",
+    "notation": "[U'] {U,BL} H U S U S",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2364",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ja-",
+    "notation": "[U] {F,BR} R' B U L R' L' R U' R B'",
+    "recognition": "Subconjunto 1L3T · J · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2365",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jb",
+    "notation": "R' U R B' R B R' L R' L' U' R",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2366",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jb+",
+    "notation": "[U] {U,BR} S' U H",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2367",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jb-",
+    "notation": "[U] {R,U} U' Rs U R U' Rw' U",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2368",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jr",
+    "notation": "[U] S U S'",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2369",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jr+",
+    "notation": "[U] {L,BL} U R' D R U R' D' R U",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2370",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jr-",
+    "notation": "[U'] {B,U} U' R BR' U R' U' R BR U R'",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2371",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jl",
+    "notation": "[U] {R,BR} L R' U R D' R U' R' D L'",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2372",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jl+",
+    "notation": "[U'] {R,U} R U' BR' R' U R U' BR R' U",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2373",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Jl-",
+    "notation": "[U] {U,BL} H' U S",
+    "recognition": "Subconjunto 1L3T · J · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2374",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — L",
+    "notation": "[U] {L,U} U' R BR Rw' U R U' Rw R' BR' U R'",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2375",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — L+",
+    "notation": "[U'] {L,U} U' R' D' R U R' D R",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2376",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — L-",
+    "notation": "{U,BL} S U H U H",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2377",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lc",
+    "notation": "[U] {R,U} Rw' D' R U' R' D R' U R Rw",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2378",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lc+",
+    "notation": "[U'] {U,BL} BLw L' U' H' U BLw' B",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2379",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lc-",
+    "notation": "[U] S U' H U' H",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2380",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — La",
+    "notation": "{L,F} Rw R' U R D' R U' R' D Rw'",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2381",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — La+",
+    "notation": "{R,U} U' R U Rw' U' R' D R' U R D' Rw",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2382",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — La-",
+    "notation": "[U'] B' BLw U' H U L BLw'",
+    "recognition": "Subconjunto 1L3T · L · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2383",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lb",
+    "notation": "{U,BL} R U' R' L R' L' R B' R B U R'",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2384",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lb+",
+    "notation": "[U'] {L,F} U Rw' R U' R' U Rw U'",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2385",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lb-",
+    "notation": "[U'] {U,BR} H' U' S",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2386",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lr",
+    "notation": "[U'] {B,BL} L' D' R U R' D R' U' R L",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2387",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lr+",
+    "notation": "[U'] S' U' H",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2388",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Lr-",
+    "notation": "[U] {R,U} U' R BR U R' U' R BR' U R'",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2389",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ll",
+    "notation": "[U'] S' U' S",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2390",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ll+",
+    "notation": "[U] {L,U} R U' BR R' U R U' BR' R' U",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2391",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Ll-",
+    "notation": "[U'] {R,F} U' R D' R' U' R D R' U'",
+    "recognition": "Subconjunto 1L3T · L · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2428",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Z",
+    "notation": "[U'] {L,U} U' R U R D' R U' R' D R U",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2429",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Z+",
+    "notation": "[U] {B,U} R U BR R BR' U BR R' BR' R' U",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2430",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Z-",
+    "notation": "[U] {U,BR} H U' S' U S",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2431",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zc",
+    "notation": "{B,U} U' R BR U R' F' R U' BR U R'",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2432",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zc+",
+    "notation": "[U] {U,BL} L BL' U S' U' BL L'",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2433",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zc-",
+    "notation": "[U'] {B,U} R U' BR R' U R U' BR' U R'",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2434",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Za",
+    "notation": "[U] L BLw' U' S' U B' R",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2435",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Za+",
+    "notation": "[U'] {B,L} U' R' BR Rw' U' R' U' Rw BR R' U",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2436",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Za-",
+    "notation": "[U'] {U,BR} R B' BR' R' BR B R' U R",
+    "recognition": "Subconjunto 1L3T · Z · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2437",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zb",
+    "notation": "{R,U} U' R BR' R' U R U' BR U R'",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2438",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zb+",
+    "notation": "[U'] {BL,BR} B' R' U' L' R' L R U R B",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2439",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zb-",
+    "notation": "[U'] S U S",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2440",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zr",
+    "notation": "[U'] {U,BR} S U S U' S",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2441",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zr+",
+    "notation": "[U'] H U S'",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2442",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zr-",
+    "notation": "[U'] {U,BL} Rs L R' L' Rw2 R'",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2443",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zl",
+    "notation": "[U'] S U H",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2444",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zl+",
+    "notation": "{U,BL} L BLw' U' S' U BLw L'",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2445",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Zl-",
+    "notation": "[U'] {BR,U} U R U' R' L' R L U R' U'",
+    "recognition": "Subconjunto 1L3T · Z · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2446",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — S",
+    "notation": "[U] {R,BR} U R' U' R' D R' U R D' R' U'",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2447",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — S+",
+    "notation": "[U'] H' U S' U' S",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2448",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — S-",
+    "notation": "{BR,U} Rw' B R' U R' L' R L U' R B' Rw",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2449",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sc",
+    "notation": "[U] {U,BL} BLw' B U' S U BLw L'",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2450",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sc+",
+    "notation": "[U] {U,BR} BLw' B U R U' B' BLw U' R'",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2451",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sc-",
+    "notation": "[U] {BL,U} U' R' L' U S' U' L R U",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2452",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sa",
+    "notation": "{L,U} R U' BR' R' U F U' R BR' R' U",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2453",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sa+",
+    "notation": "[U] {L,U} U' R BR' U R' U' R BR R' U",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2454",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sa-",
+    "notation": "[U'] {U,BR} R' BR U' S U BR' R",
+    "recognition": "Subconjunto 1L3T · S · Even.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2455",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sb",
+    "notation": "{U,BL} BLw L' U S' U' BLw' B",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2456",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sb+",
+    "notation": "[U] S' U' S'",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2457",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sb-",
+    "notation": "[U] {BR,F} L R U B R B' R' U' R' L'",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2458",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sr",
+    "notation": "[U] {U,BR} H' U' S'",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2459",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sr+",
+    "notation": "[U] {BL,F} U' R' U R B R' B' U' R U",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2460",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sr-",
+    "notation": "B' BLw U H' U' BLw' B",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2461",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sl",
+    "notation": "[U] {U,BL} S' U' S' U S'",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2462",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sl+",
+    "notation": "[U] {B,U} Rw' R U' R U Rw R2'",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  },
+  {
+    "id": "lc-1l3t-2463",
+    "phase": "1L3T",
+    "group": "1L3T",
+    "name": "1L3T — Sl-",
+    "notation": "[U] {U,BL} S U' H'",
+    "recognition": "Subconjunto 1L3T · S · Odd.",
+    "notes": "Practica el reconocimiento antes de ejecutar."
+  }
+]

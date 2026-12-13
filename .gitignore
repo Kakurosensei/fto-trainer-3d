@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+scripts/lowcubes-dump.html
+scripts/sample-l2c.html
+scripts/debug-pf.mjs
+scripts/check-notation.mjs

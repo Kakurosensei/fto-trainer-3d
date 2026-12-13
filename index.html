@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FTO Trainer 3D — Simulador y Método Bencisco</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo-dot"></span>
+          <h1>FTO Trainer <span>3D</span></h1>
+        </div>
+        <nav class="tabs" id="mode-tabs">
+          <button class="tab active" data-mode="library">Biblioteca Bencisco</button>
+          <button class="tab" data-mode="trainer">Entrenador Contrarreloj</button>
+          <button class="tab" data-mode="free">Modo Libre (WCA)</button>
+        </nav>
+        <div class="top-actions">
+          <button id="btn-reset" class="btn secondary">Reiniciar FTO</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="viewport-panel">
+          <div class="canvas-wrapper">
+            <div id="three-container"></div>
+            <div id="move-hud" class="move-hud hidden">Siguiente: <strong>R'</strong></div>
+            <div id="timer-overlay" class="timer-overlay hidden">
+              <div id="timer-display" class="timer-value">0.00s</div>
+              <div id="timer-status" class="timer-sub">Pulsa ESPACIO o realiza el primer giro</div>
+            </div>
+          </div>
+
+          <div class="controls-bar">
+            <label class="controls-toggle">
+              <input type="checkbox" id="toggle-moves" checked />
+              <span>Mostrar botones de giro (U, F, R, L...)</span>
+            </label>
+            <div id="moves-drawer">
+              <div class="face-buttons" id="face-buttons"></div>
+              <p class="shortcut-hint">
+                Ratón: arrastrar para rotar cámara · Teclado: <code>U F R L B D</code> (<code>Shift</code> = inverso <code>'</code>) · <code>Espacio</code> = cronómetro
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="side-panel">
+          <!-- MODO 1: BIBLIOTECA -->
+          <div id="panel-library" class="mode-panel">
+            <div class="panel-header">
+              <h2>Biblioteca (<span id="algo-count">0</span>)</h2>
+              <select id="phase-filter" class="select-input">
+                <option value="3L3T" selected>3-Look L3T (18)</option>
+              </select>
+            </div>
+
+            <div class="search-row">
+              <select id="subphase-filter" class="select-input" style="flex: 1">
+                <option value="ALL">Todos los subgrupos (18)</option>
+                <option value="PF">PF — Pair Formation (10)</option>
+                <option value="TL">TL — Top Layer (5)</option>
+                <option value="LT">LT — Last Triangles (3)</option>
+              </select>
+            </div>
+
+            <div class="search-row">
+              <input id="algo-search" type="search" class="text-input" placeholder="Buscar caso, grupo o notación..." />
+              <select id="mastery-filter" class="select-input">
+                <option value="ALL">Todos</option>
+                <option value="todo">Por aprender</option>
+                <option value="learning">Practicando</option>
+                <option value="mastered">Dominados</option>
+              </select>
+            </div>
+
+            <div id="algo-player" class="algo-player hidden">
+              <div class="player-top">
+                <div>
+                  <span id="player-phase" class="badge">3L3T</span>
+                  <h3 id="player-title">Caso</h3>
+                </div>
+                <button id="btn-setup-case" class="btn small secondary">Preparar caso</button>
+              </div>
+              <div id="player-notation" class="notation-track"></div>
+              <p id="player-notes" class="algo-notes"></p>
+              <div class="mastery-bar" id="player-mastery">
+                <button class="mastery-btn" data-level="todo">Por aprender</button>
+                <button class="mastery-btn" data-level="learning">Practicando</button>
+                <button class="mastery-btn" data-level="mastered">Dominado</button>
+              </div>
+              <div class="player-controls">
+                <button id="btn-play" class="btn primary">▶ Reproducir</button>
+                <button id="btn-step" class="btn secondary">Paso +1</button>
+                <button id="btn-replay" class="btn secondary">↺ Reiniciar</button>
+              </div>
+            </div>
+
+            <div id="algo-list" class="algo-list"></div>
+            <button id="btn-load-more" class="btn secondary full hidden">Cargar más casos</button>
+          </div>
+
+          <!-- MODO 2: ENTRENADOR CONTRARRELOJ -->
+          <div id="panel-trainer" class="mode-panel hidden">
+            <h2>Entrenador Contrarreloj</h2>
+            <p class="muted">
+              Filtra por subgrupo de 3-Look L3T y por tu nivel de dominio para practicar los casos que estás aprendiendo.
+            </p>
+            <div class="trainer-setup">
+              <label for="trainer-phase">Fase:</label>
+              <select id="trainer-phase" class="select-input">
+                <option value="3L3T" selected>3-Look L3T (18)</option>
+              </select>
+
+              <label for="trainer-subphase">Subgrupo 3-Look L3T:</label>
+              <select id="trainer-subphase" class="select-input">
+                <option value="ALL">Todos (PF + TL + LT)</option>
+                <option value="PF">PF — Pair Formation (10)</option>
+                <option value="TL">TL — Top Layer (5)</option>
+                <option value="LT">LT — Last Triangles (3)</option>
+              </select>
+
+              <label for="trainer-mastery">Nivel de dominio:</label>
+              <select id="trainer-mastery" class="select-input">
+                <option value="ALL">Todos los casos</option>
+                <option value="learning">Solo "Practicando"</option>
+                <option value="mastered">Solo "Dominados"</option>
+                <option value="active">Practicando + Dominados</option>
+              </select>
+
+              <button id="btn-next-case" class="btn primary full">Generar Caso Aleatorio</button>
+            </div>
+
+            <div id="trainer-card" class="trainer-card hidden">
+              <div class="trainer-meta">
+                <span>Caso activo: <strong id="trainer-case-name">Oculto</strong></span>
+                <button id="btn-reveal-hint" class="btn small secondary">Ver pista / esquema</button>
+              </div>
+              <div id="trainer-hint-box" class="hint-box hidden">
+                <div id="trainer-hint-svg" class="svg-container"></div>
+                <code id="trainer-hint-alg"></code>
+              </div>
+              <div class="trainer-stats-row">
+                <div class="stat-box">
+                  <span>Giros hechos</span>
+                  <strong id="trainer-moves">0</strong>
+                </div>
+                <div class="stat-box">
+                  <span>Óptimo</span>
+                  <strong id="trainer-optimal">-</strong>
+                </div>
+              </div>
+              <div id="trainer-result" class="trainer-result hidden"></div>
+            </div>
+
+            <div class="stats-section">
+              <h3>Historial de Entrenamiento</h3>
+              <ul id="trainer-history" class="history-list"></ul>
+            </div>
+          </div>
+
+          <!-- MODO 3: MODO LIBRE WCA -->
+          <div id="panel-free" class="mode-panel hidden">
+            <h2>Modo Libre & Cronómetro</h2>
+            <div class="scramble-box">
+              <div class="scramble-header">
+                <span>Mezcla actual (25 giros)</span>
+                <button id="btn-scramble" class="btn primary small">Mezclar FTO</button>
+              </div>
+              <p id="scramble-text" class="scramble-text">Pulsa "Mezclar FTO" para generar un scramble.</p>
+            </div>
+
+            <div class="wca-metrics">
+              <div class="stat-box">
+                <span>Mejor (PB)</span>
+                <strong id="stat-pb">--</strong>
+              </div>
+              <div class="stat-box">
+                <span>Media Ao5</span>
+                <strong id="stat-ao5">--</strong>
+              </div>
+              <div class="stat-box">
+                <span>Media Ao12</span>
+                <strong id="stat-ao12">--</strong>
+              </div>
+            </div>
+
+            <div class="stats-section">
+              <div class="panel-header">
+                <h3>Tiempos guardados</h3>
+                <button id="btn-clear-stats" class="btn small danger">Borrar</button>
+              </div>
+              <ul id="free-history" class="history-list"></ul>
+            </div>
+          </div>
+        </aside>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
